@@ -61,3 +61,34 @@ ul {
   display: flex;
   gap: 40px;
 }
+
+.nav-links a {
+  position: relative;
+  font-size: 17px;
+  color: var(--dark-color);
+  padding: 5px 0;
+  transition: color 0.3s;
+}
+
+/* 底線（一開始寬度是 0，看不到） */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--main-color);
+  transition: width 0.3s;
+}
+
+/* 滑鼠移上去、或是目前所在的頁面 */
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--main-color);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
