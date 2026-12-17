@@ -92,3 +92,21 @@ ul {
 .nav-links a.active::after {
   width: 100%;
 }
+
+/* 下載履歷按鈕 */
+.btn-download {
+  padding: 8px 22px;
+  border: 2px solid var(--main-color);
+  border-radius: 30px;
+  color: var(--main-color);
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+/* 滑鼠移上去 */
+.btn-download:hover {
+  background-color: var(--main-color);
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(79, 140, 255, 0.4);
+}
