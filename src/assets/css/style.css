@@ -1,0 +1,35 @@
+/* ===== 顏色變數 ===== */
+:root {
+  --main-color: #4f8cff; /* 主色（按鈕、重點） */
+  --dark-color: #1e2a3a; /* 深色（標題、導覽列文字） */
+  --text-color: #555; /* 一般文字 */
+  --bg-color: #f7f9fc; /* 背景 */
+  --white: #ffffff;
+}
+
+/* ===== 全站基本設定 ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Microsoft JhengHei", sans-serif;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
