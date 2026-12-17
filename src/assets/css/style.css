@@ -110,3 +110,10 @@ ul {
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(79, 140, 255, 0.4);
 }
+
+/* ===== 各區塊共用 ===== */
+section {
+  min-height: 100vh;
+  padding: 100px 8% 60px;
+  scroll-margin-top: 70px;
+}
