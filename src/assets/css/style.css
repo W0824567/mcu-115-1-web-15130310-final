@@ -336,3 +336,21 @@ section {
   max-width: 700px;
   margin-bottom: 30px;
 }
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.skill-info span:first-child {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--dark-color);
+}
+
+.skill-info span:last-child {
+  font-size: 16px;
+  font-weight: bold;
+  color: var(--main-color);
+}
