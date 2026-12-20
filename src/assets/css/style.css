@@ -276,3 +276,49 @@ section {
   color: var(--dark-color);
   margin-bottom: 20px;
 }
+
+.edu-list li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 25px 30px;
+}
+
+.edu-list strong {
+  font-size: 18px;
+  color: var(--dark-color);
+}
+
+.edu-list span {
+  font-size: 15px;
+  color: var(--main-color);
+}
+
+/* 圓點 */
+.edu-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: var(--main-color);
+  box-shadow: 0 0 0 4px rgba(79, 140, 255, 0.2);
+}
+
+/* 連接線 */
+.edu-list li::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 24px;
+  width: 2px;
+  height: calc(100% - 24px);
+  background-color: rgba(79, 140, 255, 0.3);
+}
+
+/* 最後一個不要連接線 */
+.edu-list li:last-child::after {
+  display: none;
+}
