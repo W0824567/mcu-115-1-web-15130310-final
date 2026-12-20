@@ -220,3 +220,37 @@ section {
   color: var(--white);
   transform: translateY(-3px);
 }
+
+/* ===== 區塊標題（共用） ===== */
+.section-title {
+  text-align: center;
+  font-size: 40px;
+  color: var(--dark-color);
+  margin-bottom: 50px;
+  position: relative;
+}
+
+/* 標題下方的小橫線 */
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 12px auto 0;
+  border-radius: 2px;
+  background-color: var(--main-color);
+}
+
+/* ===== 關於我 ===== */
+.about {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  gap: 30px;
+  background-color: var(--white);
+}
+
+.about .section-title {
+  width: 100%;
+}
