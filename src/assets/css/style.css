@@ -254,3 +254,25 @@ section {
 .about .section-title {
   width: 100%;
 }
+
+.about-card {
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+  padding: 35px;
+  background-color: var(--bg-color);
+  border-radius: 15px;
+  border-top: 5px solid var(--main-color);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+}
+
+.about-card h3 {
+  font-size: 24px;
+  color: var(--dark-color);
+  margin-bottom: 20px;
+}
