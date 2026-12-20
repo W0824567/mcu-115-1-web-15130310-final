@@ -135,3 +135,12 @@ section {
   display: flex;
   justify-content: center;
 }
+
+.home-img img {
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid var(--white);
+  box-shadow: 0 10px 30px rgba(79, 140, 255, 0.3);
+}
