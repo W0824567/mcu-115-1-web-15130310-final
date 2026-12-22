@@ -425,3 +425,22 @@ section {
 .portfolio-card p {
   font-size: 15px;
 }
+
+/* 滑鼠移上去：卡片變主色 */
+.portfolio-card:hover {
+  background-color: var(--main-color);
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(79, 140, 255, 0.35);
+}
+
+.portfolio-card:hover i,
+.portfolio-card:hover h3,
+.portfolio-card:hover p {
+  color: var(--white);
+}
+
+/* 還沒有連結的作品（href="#"）：變淡、不能點 */
+.portfolio-card[href="#"] {
+  opacity: 0.6;
+  pointer-events: none;
+}
