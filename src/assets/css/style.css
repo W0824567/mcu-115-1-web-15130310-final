@@ -397,3 +397,31 @@ section {
   grid-template-columns: repeat(3, 1fr);
   gap: 30px;
 }
+
+.portfolio-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 25px;
+  background-color: var(--bg-color);
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s;
+}
+
+.portfolio-card i {
+  font-size: 40px;
+  color: var(--main-color);
+  margin-bottom: 20px;
+}
+
+.portfolio-card h3 {
+  font-size: 20px;
+  color: var(--dark-color);
+  margin-bottom: 10px;
+}
+
+.portfolio-card p {
+  font-size: 15px;
+}
