@@ -599,4 +599,31 @@ section {
   .home-buttons {
     flex-wrap: wrap;
   }
+  /* 區塊間距縮小 */
+  section {
+    padding: 90px 5% 50px;
+  }
+
+  .section-title {
+    font-size: 28px;
+    margin-bottom: 35px;
+  }
+
+  /* 關於我：卡片佔滿寬度 */
+  .about-card {
+    min-width: 100%;
+    padding: 25px;
+  }
+
+  /* 作品集：一排 1 個 */
+  .portfolio-list {
+    grid-template-columns: 1fr;
+  }
+
+  /* 頁尾：連結可以換行 */
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
 }
