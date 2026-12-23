@@ -556,3 +556,47 @@ section {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* ===================================== */
+/* ===== RWD：手機（576px 以下） ===== */
+/* ===================================== */
+@media (max-width: 576px) {
+  /* 導覽列：縮小文字、隱藏下載按鈕 */
+  .logo {
+    font-size: 20px;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+
+  .navbar .btn-download {
+    display: none;
+  }
+
+  /* 首頁：縮小文字和照片 */
+  .home-text h1 {
+    font-size: 40px;
+  }
+
+  .home-text h2 {
+    font-size: 22px;
+  }
+
+  .home-text p {
+    font-size: 15px;
+  }
+
+  .home-img img {
+    width: 220px;
+    height: 220px;
+  }
+
+  .home-buttons {
+    flex-wrap: wrap;
+  }
+}
