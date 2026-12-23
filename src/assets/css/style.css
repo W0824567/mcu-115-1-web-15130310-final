@@ -505,3 +505,44 @@ section {
   background-color: var(--main-color);
   transform: translateY(-3px);
 }
+
+/* ===================================== */
+/* ===== RWD：平板（992px 以下） ===== */
+/* ===================================== */
+@media (max-width: 992px) {
+  /* 導覽列：縮小間距 */
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .nav-links {
+    gap: 25px;
+  }
+
+  /* 區塊左右留白縮小 */
+  section {
+    padding: 100px 5% 60px;
+  }
+
+  /* 首頁：改成上下排列，照片在上 */
+  .home {
+    flex-direction: column-reverse;
+    justify-content: center;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .home-text p {
+    margin: 0 auto 30px;
+  }
+
+  .home-buttons,
+  .social-icons {
+    justify-content: center;
+  }
+
+  .home-img img {
+    width: 280px;
+    height: 280px;
+  }
+}
