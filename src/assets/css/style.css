@@ -545,4 +545,14 @@ section {
     width: 280px;
     height: 280px;
   }
+
+  /* 區塊標題縮小 */
+  .section-title {
+    font-size: 34px;
+  }
+
+  /* 作品集：改成一排 2 個 */
+  .portfolio-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
