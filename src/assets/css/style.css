@@ -444,3 +444,18 @@ section {
   opacity: 0.6;
   pointer-events: none;
 }
+
+/* ===== 頁尾 ===== */
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  padding: 50px 8% 30px;
+  background-color: var(--dark-color);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.copyright {
+  font-size: 14px;
+}
