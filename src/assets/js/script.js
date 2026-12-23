@@ -1,6 +1,7 @@
-// 抓出所有區塊和導覽列連結
+// 抓出所有區塊、導覽列連結、導覽列
 const sections = document.querySelectorAll("section");
 const navLinks = document.querySelectorAll(".nav-links a");
+const navbar = document.querySelector(".navbar");
 
 // 捲動時執行
 window.addEventListener("scroll", () => {
@@ -21,4 +22,7 @@ window.addEventListener("scroll", () => {
       link.classList.add("active");
     }
   });
+
+  // 不在首頁時，導覽列加上分隔線
+  navbar.classList.toggle("scrolled", current !== "home");
 });

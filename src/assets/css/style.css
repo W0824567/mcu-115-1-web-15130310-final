@@ -50,6 +50,15 @@ ul {
   z-index: 100;
 }
 
+.navbar {
+  border-bottom: 3px solid transparent;
+  transition: border-color 0.3s;
+}
+
+.navbar.scrolled {
+  border-bottom-color: var(--main-color);
+}
+
 .logo {
   font-size: 26px;
   font-weight: bold;
